@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">
+
+      <div class="user-info">
+        <p id="navUser">Guest</p>
+      </div>
+
+      <a href="#dashboard">
+        <img src="logo.png" alt="Logo">
+      </a>
+    </div>
+
+    <ul class="menu">
+      <li><a href="EmpDashboard.html" onclick="checkAuth(event)">Dashboard</a></li>
+      <li><a href="portfolio.html" onclick="checkAuth(event)">Portfolio</a></li>
+      <li><a href="#skills" onclick="checkAuth(event)">Skills Assessment</a></li>
+      <li><a href="interview.html" onclick="checkAuth(event)">Interview Readiness</a></li>
+      <li><a href="#employer" onclick="checkAuth(event)">Employer Dashboard</a></li>
+      <li><a href="Dict.html" onclick="checkAuth(event)">DICT</a></li>
+
+      <button onclick="logout()" class="logout-btn">Logout</button>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <header id="dashboard" class="header">
+      <h1 id="welcomeText">Welcome!</h1>
+    </header>
+
+    <!-- CARDS -->
+    <section class="cards">
+      <a href="#portfolio" class="card" onclick="checkAuth(event)">Portfolio Builder</a>
+      <a href="#skills" class="card" onclick="checkAuth(event)">Skills Assessment</a>
+      <a href="#interview" class="card" onclick="checkAuth(event)">Interview Readiness</a>
+      <a href="#employer" class="card" onclick="checkAuth(event)">Results</a>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="box">
+      <h2>Portfolio</h2>
+      <input type="text" placeholder="Project Title">
+      <textarea placeholder="Description"></textarea>
+      <input type="file">
+      <button>Save Portfolio</button>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="box">
+      <h2>Skills Assessment Results</h2>
+
+      <input type="text" placeholder="Student Name">
+      <input type="number" placeholder="Exam Score">
+
+      <select>
+        <option>Certification Level</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+
+      <button>Save Result</button>
+    </section>
+
+    <!-- INTERVIEW -->
+    <section id="interview" class="box">
+      <h2>Interview Readiness (AI)</h2>
+
+      <select>
+        <option>Select Job Role</option>
+        <option>Web Developer</option>
+        <option>UI/UX Designer</option>
+      </select>
+
+      <textarea placeholder="Your Answer"></textarea>
+      <button>Submit Answer</button>
+    </section>
+
+    <!-- EMPLOYER -->
+    <section id="employer" class="box">
+      <h2>Employer Dashboard</h2>
+      <input type="text" placeholder="Search Candidate">
+    </section>
+
+  </main>
+</div>
+
+<!-- AUTH MODAL (LOGIN + REGISTER TOGGLE) -->
+<div id="authModal" class="modal">
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <h2 id="formTitle">Register</h2>
+
+    <p id="switchText">Already have an account?</p>
+    <button type="button" id="switchBtn" onclick="toggleMode()">Go to Login</button>
+
+    <br><br>
+
+    <input type="text" id="fullname" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email">
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+    <button id="actionBtn" onclick="register()">Register</button>
+
+    <p id="message"></p>
+
+  </div>
+</div>
+
+</body>
+</html>

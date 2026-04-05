@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DICT Proficiency Results</title>
+    <link rel="stylesheet" href="Dict.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <h1><span>DICT</span> System</h1>
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Encode Results</a>
+        <a href="#">Manage Results</a>
+        <a href="#">Logout</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- TITLE -->
+    <h2>DICT Proficiency Results</h2>
+
+    <!-- FORM CARD -->
+    <div class="card">
+        <h3>Add Student Result</h3>
+
+        <div class="form-group">
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter student name">
+        </div>
+
+        <div class="form-group">
+            <label>Exam Score</label>
+            <input type="number" placeholder="Enter score">
+        </div>
+
+        <div class="form-group">
+            <label>Certification Level</label>
+            <select>
+                <option>Select Level</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+        </div>
+
+        <button class="btn-primary">Save Result</button>
+    </div>
+
+    <!-- TABLE CARD -->
+    <div class="card">
+        <h3>Student Records</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Score</th>
+                    <th>Certification</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ana Reyes</td>
+                    <td class="score">85</td>
+                    <td>Advanced</td>
+                    <td>
+                        <button class="btn-edit">Edit</button>
+                        <button class="btn-delete">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mark Lopez</td>
+                    <td class="score">78</td>
+                    <td>Intermediate</td>
+                    <td>
+                        <button class="btn-edit">Edit</button>
+                        <button class="btn-delete">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+
+/* CENTER */
+.wrapper {
+  max-width: 720px;
+  margin: auto;
+}
+
+/* NAV */
+.nav {
+  background: #ffffff;
+  padding: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #444;
+  margin: 0 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* MAIN BOX */
+.box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* TITLE */
+.box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* LABELS */
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* INPUTS */
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+/* FOCUS EFFECT */
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #888;
+  background: #fff;
+}
+
+/* BUTTON */
+button {
+  display: block;
+  margin: 25px auto;
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #222;
+}
+
+/* DIVIDER */
+.divider {
+  border-top: 1px solid #ddd;
+  margin: 25px 0;
+}
+
+/* PROJECT LIST */
+p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* LINKS */
+p a {
+  text-decoration: none;
+  color: #444;
+  margin: 0 5px;
+  font-weight: 500;
+}
+
+p a:hover {
+  text-decoration: underline;
+  color: #000;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employer Dashboard</title>
+  <link rel="stylesheet" href="EmpDashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Company Logo">
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Candidates</a></li>
+    <li><a href="#">Filters</a></li>
+    <li><a href="#">Shortlist</a></li>
+    <li><a href="#">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    <h1>Employer Dashboard</h1>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+      <input type="text" placeholder="Search Candidate...">
+      <button>Search</button>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters">
+      <select>
+        <option>Skill</option>
+        <option>Web Dev</option>
+        <option>UI/UX</option>
+        <option>Programming</option>
+      </select>
+
+      <select>
+        <option>Experience</option>
+        <option>1-2 Years</option>
+        <option>3-5 Years</option>
+        <option>5+ Years</option>
+      </select>
+    </div>
+
+    <!-- TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Skills</th>
+          <th>Portfolio</th>
+          <th>Shortlist</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Juan Dela Cruz</td>
+          <td>Web Dev</td>
+          <td><a href="#">View</a></td>
+          <td><button class="btn">Add</button></td>
+        </tr>
+        <tr>
+          <td>Maria Cruz</td>
+          <td>UI/UX</td>
+          <td><a href="#">View</a></td>
+          <td><button class="btn">Add</button></td>
+        </tr>
+        <tr>
+          <td>Pedro Santos</td>
+          <td>Programming</td>
+          <td><a href="#">View</a></td>
+          <td><button class="btn">Add</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>
